@@ -51,6 +51,12 @@ PLAYER_STATUS: dict[str, str] = {
     # Washington (Nov 8), had knee surgery, multiple sources (ESPN, CBS
     # Sports, Bleacher Report) say he's out for the rest of the regular
     # season and likely the playoffs too (4-5 month recovery estimate).
+    # Second pass same night: LJ Martin (CFB) cleared — ran for 116 yards
+    # and a TD in BYU's Nov 28 regular-season-finale senior-day start vs.
+    # Cincinnati, back to a full workload. Malachi Toney (CFB) cleared —
+    # Miami HC Mario Cristobal confirmed him as a go for the Dec 5 ACC
+    # title game vs. Wake Forest, on top of appearing in Nov 28 pregame
+    # warmups.
     # Everything else re-confirmed accurate or left unchanged on
     # insufficient confidence as of tonight; no pool removals found.
     # Still mid-resolution, re-check next run rather than guess: Tyrese
@@ -59,9 +65,7 @@ PLAYER_STATUS: dict[str, str] = {
     # actually played; Kawhi Leonard's (NBA) current game-log is unclear
     # from search (noisy/conflicting team attribution); Jalen Duren (NBA)
     # was doing a G-League rehab assignment as of Nov 28 with "early
-    # December" as the target, not yet confirmed activated; Malachi Toney
-    # (CFB) warmed up before Miami's Nov 28 game and was expected back for
-    # the Dec 5 ACC title game vs. Wake Forest, not yet confirmed played.
+    # December" as the target, not yet confirmed activated.
     "Tyreek Hill": "OUT",         # NFL — unsigned FA recovering from knee reconstruction; still no team signing found as of Dec 4 — keep OUT until signed
     "Jayden Higgins": "IR",      # NFL — torn ACL, out for the season
     "Spencer Strider": "IL",     # MLB — right elbow inflammation since June, hasn't pitched since, locker reportedly cleared out at end of the Braves' season; no indication of a 2026 return
@@ -76,10 +80,8 @@ PLAYER_STATUS: dict[str, str] = {
     "Dante Moore": "OUT",        # CFB — Oregon QB, targeting-hit concussion vs. USC (Sep 26); Dan Lanning confirmed (~Oct 26-27) he will not return this season, now a scout-team QB; Raiola starting in his absence
     "De'Von Achane": "IR",       # NFL — torn ACL vs. Chiefs Sep 28, placed on IR, out for the rest of the 2026 season; a late-Nov update says Dolphins coach Hafley is optimistic heading into 2027, still plenty of rehab ahead
     "Jaxson Dart": "IR",         # NFL — left knee surgery (MCL/PCL/meniscus) after Week 3 MNF hit vs. Rams; out for the rest of the regular season, playoff return called ambitious
-    "LJ Martin": "Q",             # CFB — BYU RB, returned from a lower-body/ankle injury Nov 7 vs. Utah but in a clearly limited role (7 carries/19 yards/1 TD, 1 catch/5 yards in a 28-20 loss) — not yet back to full workload, keep as Q
     "Duce Robinson": "OUT",       # CFB — Florida State WR, torn ACL in the Nov 1 loss to Clemson; AP source says season-ending knee surgery, out for the rest of 2026
     "Avery Johnson": "OUT",       # CFB — Kansas State QB, neck/shoulder injury; confirmed (Nov 18 report) sidelined for the remainder of the 2026 season after missing 5 straight games, eligible to return for a 5th season in 2027
-    "Malachi Toney": "OUT",       # CFB — Miami WR, high ankle sprain (TightRope surgery Nov 5); warmed up before the Nov 28 Boston College game and AP reports he's expected back for the Dec 5 ACC title game vs. Wake Forest — keep OUT until he's actually confirmed to play
     "Jalen Duren": "OUT",        # NBA — Pistons C, right hamstring strain suffered vs. Heat Oct 23; assigned to G-League rehab Nov 28, team sources point to an early-December return but not yet activated
     "Anthony Edwards": "OUT",    # NBA — Timberwolves, right knee arthroscopic "cleanup" procedure; as of a Nov 20 update he still has "no clue" on a return date, original target was up-to-two-months (~late Dec)
     "Tyrese Haliburton": "OUT",  # NBA — Pacers, left hamstring strain suffered four games into his return from last season's Achilles tear; reported probable/set to return Dec 1-2 vs. Cleveland after a 16-game absence, but not yet confirmed in a box score — re-check next run
