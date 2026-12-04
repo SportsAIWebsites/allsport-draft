@@ -36,50 +36,58 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
-    # Updated 2026-11-12. NFL, CFB, NHL, NBA, and CBB seasons are all live,
-    # so Q/D tags are valid for all five; MLB is in its offseason, so no
-    # MLB Q/D. Re-verified all existing tags tonight plus a top-20/30 spot
-    # check per sport across all six leagues. Changes found: Travis
-    # Etienne Jr. (NFL) cleared — confirmed he played a full workload in
-    # Week 9 (22 carries/84 yards, 5 catches/31 yards in the Saints' OT
-    # win over the Raiders), resolving last night's open question. Breece
-    # Hall (NFL) cleared — official Jets recap confirms he returned Week 9
-    # (Nov 8 @ Chiefs, 87 scrimmage yards), ending his 5-game absence.
+    # Updated 2026-12-04 (first run in 3 weeks; prior run was 2026-11-12,
+    # so this pass covers a wider news gap than usual). NFL, CFB, NHL, NBA,
+    # and CBB seasons are all live, so Q/D tags are valid for all five
+    # (CFB regular season has ended but conference title/bowl/CFP games
+    # remain, so Q/D still applies to CFB players on teams with games
+    # left); MLB is in its offseason, so no MLB Q/D. Re-verified all
+    # existing tags plus a top-20/30 spot check per sport across all six
+    # leagues. Changes found: Aleksander Barkov (NHL) cleared — confirmed
+    # he returned and scored in the Nov 25 win over Ottawa, ending his
+    # ~7-week absence. Brandon Ingram (NBA) cleared — made his Clippers
+    # debut Nov 23 vs. Houston. Puka Nacua (NFL) added as IR — suffered
+    # MCL/PCL sprains + turf toe on the Rams' final offensive snap vs.
+    # Washington (Nov 8), had knee surgery, multiple sources (ESPN, CBS
+    # Sports, Bleacher Report) say he's out for the rest of the regular
+    # season and likely the playoffs too (4-5 month recovery estimate).
     # Everything else re-confirmed accurate or left unchanged on
     # insufficient confidence as of tonight; no pool removals found.
-    # Still mid-resolution, re-check next run rather than guess: Kawhi
-    # Leonard's (NBA) actual return date (debuted for Toronto earlier this
-    # season before the late-Oct knee swelling, but couldn't confirm
-    # whether he played the Nov 11 game vs. Boston), Tyrese Haliburton's
-    # (NBA) and Anthony Edwards' (NBA) current week-to-week timelines, and
-    # Ahmad Hardy's (CFB) workload trend as Missouri's season progresses.
-    "Tyreek Hill": "OUT",         # NFL — unsigned FA recovering from knee reconstruction; Chiefs reunion reportedly "looks dead" as of ~Nov 3 (team has moved on, DV-verdict liability baggage scaring off suitors), still no team imminent — keep OUT until signed
+    # Still mid-resolution, re-check next run rather than guess: Tyrese
+    # Haliburton (NBA) was reported probable/set to return Dec 1-2 vs.
+    # Cleveland after a 16-game absence but no box score confirms he
+    # actually played; Kawhi Leonard's (NBA) current game-log is unclear
+    # from search (noisy/conflicting team attribution); Jalen Duren (NBA)
+    # was doing a G-League rehab assignment as of Nov 28 with "early
+    # December" as the target, not yet confirmed activated; Malachi Toney
+    # (CFB) warmed up before Miami's Nov 28 game and was expected back for
+    # the Dec 5 ACC title game vs. Wake Forest, not yet confirmed played.
+    "Tyreek Hill": "OUT",         # NFL — unsigned FA recovering from knee reconstruction; still no team signing found as of Dec 4 — keep OUT until signed
     "Jayden Higgins": "IR",      # NFL — torn ACL, out for the season
     "Spencer Strider": "IL",     # MLB — right elbow inflammation since June, hasn't pitched since, locker reportedly cleared out at end of the Braves' season; no indication of a 2026 return
     "Nick Kurtz": "IL",          # MLB — 60-day IL for chronic thumb tear (PRP injection Aug 4), done for 2026
     "Jimmy Butler": "IR",        # NBA — torn ACL, will open 2026-27 season injured; return timeline reports diverge between Christmas and Feb 2027 (~1 year post-surgery)
-    "JT Toppin": "OUT",          # CBB — ACL tear Feb 2026, Texas Tech has confirmed he will play in 2026-27 but with no firm return date; won't be ready anywhere close to the start of the season
+    "JT Toppin": "OUT",          # CBB — ACL tear Feb 2026, Texas Tech has confirmed he will play in 2026-27 but still rehabbing as of late Oct per team reporting, no season debut confirmed yet
     "Donnie Freeman": "OUT",     # CBB — ruptured Achilles (offseason workout), out for 2026-27 season
     "Ahmad Hardy": "Q",          # CFB — Missouri RB recovering from a gunshot wound (May 11); made his confirmed season debut vs. Arkansas (Oct 31) with 3 carries for 42 yards, still a clearly limited/backup role behind Jamal Roberts — bullet is still lodged near his femur, keep as Q while workload remains managed
-    "Julian Sayin": "OUT",       # CFB — Ohio State QB, right shoulder injury vs. Indiana (Oct 17) on a hit from Mario Landino; Ryan Day updated (Oct 21) his earlier "several weeks" language to "out indefinitely," not ruling out missing the rest of the season incl. postseason; true freshman Luke Fahey (with Tavien St. Clair also in the mix) starting in his absence heading into the Oct 31 USC game
+    "Julian Sayin": "OUT",       # CFB — Ohio State QB, right shoulder injury vs. Indiana (Oct 17); Ryan Day called him out indefinitely with a plan in place in case he misses the rest of the season incl. postseason; true freshman Luke Fahey starting in his absence
     "Ricky Pearsall": "IR",      # NFL — PCL surgery, out for the season
     "Shaedon Sharpe": "IR",      # NBA — torn (lateral) meniscus in right knee, surgery late Aug 2026; ruled out ~6 months, targeting a late Feb/early Mar 2027 return, will miss start of 2026-27 season
-    "Dante Moore": "OUT",        # CFB — Oregon QB, targeting-hit concussion vs. USC (Sep 26); Dan Lanning confirmed (~Oct 26-27) he will not return this season, now a scout-team QB; Raiola/Thomas splitting starts in his absence
-    "De'Von Achane": "IR",       # NFL — torn ACL vs. Chiefs Sep 28, placed on IR, out for the rest of the 2026 season
-    "Jaxson Dart": "IR",         # NFL — left knee surgery (MCL/PCL/meniscus) after Week 3 MNF hit vs. Rams; surgery "went well" per Harbaugh, out for the rest of the regular season, playoff return called ambitious
-    "Brandon Ingram": "OUT",     # NBA — partially torn Achilles found during recent heel surgery; will miss the start of the 2026-27 season; now with the Clippers after the Sept 15 Kawhi Leonard/Raptors trade — PLAYER_TEAM corrected to LAC
+    "Dante Moore": "OUT",        # CFB — Oregon QB, targeting-hit concussion vs. USC (Sep 26); Dan Lanning confirmed (~Oct 26-27) he will not return this season, now a scout-team QB; Raiola starting in his absence
+    "De'Von Achane": "IR",       # NFL — torn ACL vs. Chiefs Sep 28, placed on IR, out for the rest of the 2026 season; a late-Nov update says Dolphins coach Hafley is optimistic heading into 2027, still plenty of rehab ahead
+    "Jaxson Dart": "IR",         # NFL — left knee surgery (MCL/PCL/meniscus) after Week 3 MNF hit vs. Rams; out for the rest of the regular season, playoff return called ambitious
     "LJ Martin": "Q",             # CFB — BYU RB, returned from a lower-body/ankle injury Nov 7 vs. Utah but in a clearly limited role (7 carries/19 yards/1 TD, 1 catch/5 yards in a 28-20 loss) — not yet back to full workload, keep as Q
     "Duce Robinson": "OUT",       # CFB — Florida State WR, torn ACL in the Nov 1 loss to Clemson; AP source says season-ending knee surgery, out for the rest of 2026
-    "Avery Johnson": "OUT",       # CFB — Kansas State QB, neck/shoulder injury, has missed 2 straight games (Weeks 8-9); coach Collin Klein said (Nov 3) a return is "probably looking longer than not" with only an "outside chance" of playing again in 2026
-    "Malachi Toney": "OUT",       # CFB — Miami WR, high ankle sprain suffered in practice Nov 4, scheduled for surgery (TightRope procedure); team/AP source said he'd miss the Nov 7 Notre Dame game and multiple games after, ~4-6 week timeline, possible return by the CFP
-    "Aleksander Barkov": "IR",   # NHL — left-leg injury (not a recurrence of last year's right knee) vs. Sharks Oct 1, placed on long-term IR Oct 3; still not practicing full-contact as of Nov 10, doing on-ice/morning-skate work during the Panthers' road trip, realistic return window still mid/late Nov, team says not season-ending
-    "Jalen Duren": "OUT",        # NBA — Pistons C, right hamstring strain suffered vs. Heat Oct 23; re-eval window extended (per Nov 9 report) to ~Nov 23, still week-to-week
-    "Anthony Edwards": "OUT",    # NBA — Timberwolves, right knee arthroscopic "cleanup" procedure (not a meniscus tear per reports); ruled out this week, team says could miss up to two months, Connelly doesn't currently believe it costs him the rest of the season
-    "Tyrese Haliburton": "OUT",  # NBA — Pacers, left hamstring strain suffered four games into his return from last season's Achilles tear; Carlisle calls it mild but ruled him week-to-week with no return before a re-eval in ~2 weeks (~Nov 11)
-    "Kewan Lacy": "OUT",          # CFB — Ole Miss RB, dislocated (left) shoulder vs. Texas (Oct 25); confirmed sidelined for a second straight game vs. Georgia (Nov 7) in addition to the Oct 31 Auburn game, still no new timetable given
-    "Kawhi Leonard": "OUT",       # NBA — now with the Raptors (Sept 15 trade for Brandon Ingram, PLAYER_TEAM corrected to TOR), left knee swelling since ~Oct 25-26; team announced (Nov 3) he's completed treatment and begun the formal return-to-play ramp-up, earliest possible return Nov 11 vs. Boston, no official return date yet
-    "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; Shams Charania reported a multi-week absence (typical 4-6 week high-ankle-sprain timeline, which would put a return in late Nov), no team return date or activation confirmed as of tonight
-    "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline that runs into 2027
+    "Avery Johnson": "OUT",       # CFB — Kansas State QB, neck/shoulder injury; confirmed (Nov 18 report) sidelined for the remainder of the 2026 season after missing 5 straight games, eligible to return for a 5th season in 2027
+    "Malachi Toney": "OUT",       # CFB — Miami WR, high ankle sprain (TightRope surgery Nov 5); warmed up before the Nov 28 Boston College game and AP reports he's expected back for the Dec 5 ACC title game vs. Wake Forest — keep OUT until he's actually confirmed to play
+    "Jalen Duren": "OUT",        # NBA — Pistons C, right hamstring strain suffered vs. Heat Oct 23; assigned to G-League rehab Nov 28, team sources point to an early-December return but not yet activated
+    "Anthony Edwards": "OUT",    # NBA — Timberwolves, right knee arthroscopic "cleanup" procedure; as of a Nov 20 update he still has "no clue" on a return date, original target was up-to-two-months (~late Dec)
+    "Tyrese Haliburton": "OUT",  # NBA — Pacers, left hamstring strain suffered four games into his return from last season's Achilles tear; reported probable/set to return Dec 1-2 vs. Cleveland after a 16-game absence, but not yet confirmed in a box score — re-check next run
+    "Kewan Lacy": "OUT",          # CFB — Ole Miss RB, dislocated (left) shoulder vs. Texas (Oct 25); multiple Nov reports now say he's done for the rest of the 2026 season, no return since
+    "Kawhi Leonard": "OUT",       # NBA — now with the Raptors (Sept 15 trade for Brandon Ingram, PLAYER_TEAM corrected to TOR), left knee swelling since ~Oct 25-26; completed treatment and began return-to-play process early Nov, current game activity unclear from available reporting — re-check next run
+    "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
+    "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
+    "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
 }
 
 
