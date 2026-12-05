@@ -36,6 +36,20 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-05. NFL, CFB, NHL, NBA, and CBB seasons are all live
+    # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
+    # top-25 spot check per sport across all six leagues. One change found:
+    # David Pastrnak (NHL) added as IR — placed on injured reserve Nov 30
+    # with a lower-body injury suffered Nov 27 vs. Toronto, no return
+    # update yet (multiple sources: Daily Faceoff, Boston.com, RotoBaller).
+    # Everything else re-confirmed accurate or left unchanged on
+    # insufficient confidence as of tonight; no pool removals found. Still
+    # mid-resolution, re-check next run rather than guess: Tyrese Haliburton
+    # (NBA) reportedly returned Dec 1-2 vs. Cleveland but no box score
+    # confirms it yet; Kawhi Leonard (NBA) and Jalen Duren (NBA) activation
+    # status still unclear from search; Nikita Kucherov (NHL) left a Nov 28
+    # game with an undisclosed injury, status murky.
+    #
     # Updated 2026-12-04 (first run in 3 weeks; prior run was 2026-11-12,
     # so this pass covers a wider news gap than usual). NFL, CFB, NHL, NBA,
     # and CBB seasons are all live, so Q/D tags are valid for all five
@@ -90,6 +104,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
+    "David Pastrnak": "IR",       # NHL — Bruins RW, placed on IR Nov 30 with a lower-body injury suffered Nov 27 vs. Toronto (non-contact); team said at least a week, no return update yet
 }
 
 
