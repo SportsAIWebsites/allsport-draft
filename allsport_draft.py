@@ -36,6 +36,24 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-06. NFL, CFB, NHL, NBA, and CBB seasons are all live
+    # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
+    # top-25/30 spot check per sport across all six leagues. Changes found:
+    # Tyrese Haliburton (NBA) cleared — confirmed he returned Dec 1 and
+    # played in the Pacers' 124-107 win over Cleveland (Spectrum News,
+    # Bleacher Report, NBA.com), ending his 16-game hamstring absence.
+    # Nikita Kucherov (NHL) added as Q — day-to-day with an undisclosed
+    # lower-body injury, missed games vs. Montreal (Dec 3) and others since
+    # leaving the Nov 28 game vs. Florida; no IR placement, no timeline yet
+    # (NHL.com status reports Dec 2-3, Daily Faceoff).
+    # Everything else re-confirmed accurate or left unchanged on
+    # insufficient confidence as of tonight; no pool removals found. Still
+    # mid-resolution, re-check next run rather than guess: Kawhi Leonard
+    # (NBA) activation status still unclear from search (last confirmed
+    # update Nov 24, re-eval due ~Dec 1, no confirmed game return since);
+    # Jalen Duren (NBA) suffered a new ankle sprain Nov 30 during his
+    # hamstring rehab, re-evaluated in another week, still OUT.
+    #
     # Updated 2026-12-05. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
     # top-25 spot check per sport across all six leagues. One change found:
@@ -98,13 +116,13 @@ PLAYER_STATUS: dict[str, str] = {
     "Avery Johnson": "OUT",       # CFB — Kansas State QB, neck/shoulder injury; confirmed (Nov 18 report) sidelined for the remainder of the 2026 season after missing 5 straight games, eligible to return for a 5th season in 2027
     "Jalen Duren": "OUT",        # NBA — Pistons C, right hamstring strain suffered vs. Heat Oct 23; assigned to G-League rehab Nov 28, team sources point to an early-December return but not yet activated
     "Anthony Edwards": "OUT",    # NBA — Timberwolves, right knee arthroscopic "cleanup" procedure; as of a Nov 20 update he still has "no clue" on a return date, original target was up-to-two-months (~late Dec)
-    "Tyrese Haliburton": "OUT",  # NBA — Pacers, left hamstring strain suffered four games into his return from last season's Achilles tear; reported probable/set to return Dec 1-2 vs. Cleveland after a 16-game absence, but not yet confirmed in a box score — re-check next run
     "Kewan Lacy": "OUT",          # CFB — Ole Miss RB, dislocated (left) shoulder vs. Texas (Oct 25); multiple Nov reports now say he's done for the rest of the 2026 season, no return since
     "Kawhi Leonard": "OUT",       # NBA — now with the Raptors (Sept 15 trade for Brandon Ingram, PLAYER_TEAM corrected to TOR), left knee swelling since ~Oct 25-26; completed treatment and began return-to-play process early Nov, current game activity unclear from available reporting — re-check next run
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
     "David Pastrnak": "IR",       # NHL — Bruins RW, placed on IR Nov 30 with a lower-body injury suffered Nov 27 vs. Toronto (non-contact); team said at least a week, no return update yet
+    "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
 }
 
 
