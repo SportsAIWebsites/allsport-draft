@@ -36,6 +36,28 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-07. NFL, CFB, NHL, NBA, and CBB seasons are all live
+    # (MLB in offseason, no MLB Q/D; CFB conference title games played
+    # Dec 5-6, CFP bracket set Dec 6, no new tag-worthy injuries found from
+    # championship weekend). Re-verified all existing tags plus a top-25/30
+    # spot check per sport across all six leagues. No tag changes found —
+    # every existing Q/D/IR/IL/OUT tag re-confirmed accurate (Hill, Higgins,
+    # Strider, Kurtz, Pearsall, Achane, Dart, Nacua, Butler, Toppin,
+    # Freeman, Hardy, Sayin, Pearsall, Sharpe, Duren, Edwards, Kewan Lacy,
+    # Kawhi Leonard, Banchero, Holmgren, Nacua, Pastrnak, Kucherov, Moore,
+    # Robinson, Avery Johnson all unchanged; no new return-to-play or
+    # season-ending news found for any). No pool removals — no tagged
+    # player confirmed to have retired or left their league entirely.
+    # Still mid-resolution/unclear from available reporting, re-check next
+    # run: Kawhi Leonard (NBA) activation status still unclear; Jalen Duren
+    # (NBA) and Anthony Edwards (NBA) no confirmed return date yet; Paolo
+    # Banchero (NBA) and Chet Holmgren (NBA) nearing the end of their
+    # original return windows but no activation confirmed; JT Toppin (CBB)
+    # season debut still unconfirmed.
+    # Separately, fixed a stale PLAYER_TEAM entry unrelated to the above:
+    # Giannis Antetokounmpo was traded from the Bucks to the Heat (deal
+    # agreed June 2026, since finalized); corrected MIL -> MIA.
+    #
     # Updated 2026-12-06. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
     # top-25/30 spot check per sport across all six leagues. Changes found:
@@ -1146,7 +1168,7 @@ PLAYER_TEAM: dict[str, str] = {
     "Luka Doncic": "LAL",
     "Tyrese Maxey": "PHI",
     "Cade Cunningham": "DET",
-    "Giannis Antetokounmpo": "MIL",
+    "Giannis Antetokounmpo": "MIA",
     "Jalen Johnson": "ATL",
     "Donovan Mitchell": "CLE",
     "Anthony Edwards": "MIN",
