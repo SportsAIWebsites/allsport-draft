@@ -57,6 +57,11 @@ PLAYER_STATUS: dict[str, str] = {
     # Separately, fixed a stale PLAYER_TEAM entry unrelated to the above:
     # Giannis Antetokounmpo was traded from the Bucks to the Heat (deal
     # agreed June 2026, since finalized); corrected MIL -> MIA.
+    # Second pass same night: Tyran Stokes (CBB) added as Q — ongoing right
+    # knee/leg bone bruise since Nov 18, missed the WVU semifinal (Nov 20)
+    # and Northern Iowa (Nov 30) with knee soreness, played through pain in
+    # other recent games, Kansas HC Bill Self uncertain on severity (KCTV5
+    # Nov 18, Nov 30 reports).
     #
     # Updated 2026-12-06. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
@@ -145,6 +150,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
     "David Pastrnak": "IR",       # NHL — Bruins RW, placed on IR Nov 30 with a lower-body injury suffered Nov 27 vs. Toronto (non-contact); team said at least a week, no return update yet
     "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
+    "Tyran Stokes": "Q",          # CBB — Kansas SF, ongoing right knee/leg bone bruise since ~Nov 18; missed games vs. WVU (Nov 20) and Northern Iowa (Nov 30) with knee soreness, played through it in other games, HC Bill Self uncertain on severity
 }
 
 
