@@ -36,6 +36,19 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-09. NFL, CFB, NHL, NBA, and CBB seasons are all live
+    # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
+    # top-25/30 spot check per sport across all six leagues. One change:
+    # David Pastrnak (NHL) cleared — activated off IR Dec 5 and played vs.
+    # Detroit (Daily Faceoff, Boston25News), ending his lower-body-injury
+    # absence. Everything else re-confirmed accurate or left unchanged on
+    # insufficient confidence (Hill, Higgins, Strider, Kurtz, Pearsall,
+    # Achane, Dart, Nacua, Butler, Toppin, Freeman, Hardy, Sayin, Sharpe,
+    # Duren, Edwards, Kewan Lacy, Kawhi Leonard, Banchero, Holmgren, Moore,
+    # Robinson, Avery Johnson, Kucherov, Tyran Stokes all unchanged). No
+    # pool removals — no tagged player confirmed to have retired or left
+    # their league entirely.
+    #
     # Updated 2026-12-07. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D; CFB conference title games played
     # Dec 5-6, CFP bracket set Dec 6, no new tag-worthy injuries found from
@@ -148,7 +161,6 @@ PLAYER_STATUS: dict[str, str] = {
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
-    "David Pastrnak": "IR",       # NHL — Bruins RW, placed on IR Nov 30 with a lower-body injury suffered Nov 27 vs. Toronto (non-contact); team said at least a week, no return update yet
     "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
     "Tyran Stokes": "Q",          # CBB — Kansas SF, ongoing right knee/leg bone bruise since ~Nov 18; missed games vs. WVU (Nov 20) and Northern Iowa (Nov 30) with knee soreness, played through it in other games, HC Bill Self uncertain on severity
 }
