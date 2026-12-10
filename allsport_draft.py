@@ -36,6 +36,22 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-10. NFL, CFB, NHL, NBA, and CBB seasons are all live
+    # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
+    # top-25/30 spot check per sport across all six leagues. One change:
+    # Nathan MacKinnon (NHL) added as IR — lower-body injury from a Nov 12
+    # cross-check vs. Ottawa, timeline extended to ~12 weeks after a
+    # specialist visit (Nov 21 update), expected out until after the NHL
+    # All-Star break (NHL.com, TSN, Daily Faceoff). Everything else
+    # re-confirmed accurate or left unchanged on insufficient confidence.
+    # No pool removals — no tagged player confirmed to have retired or
+    # left their league entirely. CFB note: confirmed current 2026-27 CFP
+    # field (Georgia, Utah, Notre Dame, Wake Forest byes; Texas, Tennessee,
+    # Miami, BYU, Indiana, Texas Tech, Iowa, Boise State); Ohio State,
+    # Oregon, and Ole Miss (home teams of three OUT-tagged players) are not
+    # in this year's field, which doesn't change those tags since all
+    # three are already out for the season regardless of bowl eligibility.
+    #
     # Updated 2026-12-09. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
     # top-25/30 spot check per sport across all six leagues. One change:
@@ -163,6 +179,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
     "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
     "Tyran Stokes": "Q",          # CBB — Kansas SF, ongoing right knee/leg bone bruise since ~Nov 18; missed games vs. WVU (Nov 20) and Northern Iowa (Nov 30) with knee soreness, played through it in other games, HC Bill Self uncertain on severity
+    "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline extended to ~12 weeks after a Nov 21 specialist visit, expected out until after the NHL All-Star break
 }
 
 
