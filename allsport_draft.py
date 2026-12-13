@@ -36,6 +36,24 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-13 (prior run was 2026-12-10). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
+    # day confirmed March 24). Re-verified all existing tags plus a
+    # top-20/30 spot check per sport across all six leagues. One change
+    # found: David Pastrnak (NHL) added back as IR — placed on injured
+    # reserve Dec 9 with a lower-body injury (Bruins recalled Alex Steeves
+    # on an emergency basis), minimum 7-day NHL IR stint, no return
+    # confirmed since (NHL.com, TSN, Daily Faceoff, Boston Globe/Boston.com,
+    # Yardbarker). Everything else re-confirmed accurate or left unchanged
+    # on insufficient confidence as of tonight — no pool removals found.
+    # Still mid-resolution, re-check next run rather than guess: Kawhi
+    # Leonard (NBA), Jalen Duren (NBA), Anthony Edwards (NBA), Paolo
+    # Banchero (NBA), and Chet Holmgren (NBA) all still have no confirmed
+    # activation/return date from available reporting; Nikita Kucherov
+    # (NHL) and Tyran Stokes (CBB) remain day-to-day with no new timeline;
+    # Ahmad Hardy (CFB) and JT Toppin (CBB) status unchanged, no new
+    # reporting found.
+    #
     # Updated 2026-12-10. NFL, CFB, NHL, NBA, and CBB seasons are all live
     # (MLB in offseason, no MLB Q/D). Re-verified all existing tags plus a
     # top-25/30 spot check per sport across all six leagues. One change:
@@ -180,6 +198,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
     "Tyran Stokes": "Q",          # CBB — Kansas SF, ongoing right knee/leg bone bruise since ~Nov 18; missed games vs. WVU (Nov 20) and Northern Iowa (Nov 30) with knee soreness, played through it in other games, HC Bill Self uncertain on severity
     "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline extended to ~12 weeks after a Nov 21 specialist visit, expected out until after the NHL All-Star break
+    "David Pastrnak": "IR",       # NHL — Bruins RW, placed on injured reserve Dec 9 with a lower-body injury (Alex Steeves recalled on emergency basis); minimum 7-day NHL IR stint, no return confirmed yet
 }
 
 
