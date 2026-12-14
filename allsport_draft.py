@@ -36,6 +36,38 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-14 (prior run was 2026-12-13). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
+    # day still March 24). Re-verified all 27 existing tags plus a
+    # top-20/30 spot check per sport across all six leagues (NFL/MLB,
+    # NHL/NBA, and CFB/CBB checked in parallel). No tag changes and no pool
+    # removals found tonight. One note-only update: Tyreek Hill (NFL) was
+    # also suspended by the league for the rest of the 2026 season plus
+    # the playoffs (personal conduct policy, announced Dec 9) on top of his
+    # existing knee-injury absence — still OUT, just a fuller reason.
+    # Flagged for a closer look next run rather than guessed at tonight:
+    # David Pastrnak (NHL) first became IR-eligible again Dec 15, one day
+    # after this run; Nathan MacKinnon (NHL) was seen skating/practicing
+    # Dec 11 for the first time since his injury, no clearance confirmed
+    # yet; Kawhi Leonard (NBA) was assigned to the Raptors' G League
+    # affiliate Dec 9 as part of his return-to-play progression, not yet
+    # activated; Jalen Duren (NBA) suffered a new ankle-sprain setback
+    # during his hamstring rehab assignment, re-eval pushed to ~Dec 24;
+    # Anthony Edwards (NBA) is close to his original ~late-Dec timeline
+    # with no confirmed activation yet; JT Toppin (CBB) remains the
+    # lowest-confidence "unchanged" — no 2026-27 season debut could be
+    # confirmed via search, worth checking Texas Tech's box scores
+    # directly next time. Also surfaced but deliberately left alone as
+    # out of scope for this status-only job (roster/team metadata, not a
+    # status tag): Donnie Freeman (CBB) appears to have transferred from
+    # Syracuse to St. John's before this season per ESPN/NBC Sports/St.
+    # John's official reporting — the OUT tag (season-ending Achilles,
+    # confirmed by Rick Pitino) is still correct, but his team field may
+    # be stale; worth a manual look. A low-confidence, likely-contaminated
+    # search also suggested Quinn Hughes (NHL, untagged) might have an
+    # undisclosed injury, but results conflicted on which team he's even
+    # on, so no tag was added — re-check with a cleaner search next run.
+    #
     # Updated 2026-12-13 (prior run was 2026-12-10). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
     # day confirmed March 24). Re-verified all existing tags plus a
@@ -172,7 +204,7 @@ PLAYER_STATUS: dict[str, str] = {
     # from search (noisy/conflicting team attribution); Jalen Duren (NBA)
     # was doing a G-League rehab assignment as of Nov 28 with "early
     # December" as the target, not yet confirmed activated.
-    "Tyreek Hill": "OUT",         # NFL — unsigned FA recovering from knee reconstruction; still no team signing found as of Dec 4 — keep OUT until signed
+    "Tyreek Hill": "OUT",         # NFL — unsigned FA recovering from knee reconstruction (no signing found); also suspended by the league for the rest of 2026 incl. playoffs (personal conduct policy, Dec 9) — can't practice/play until after Super Bowl LXI regardless of signing
     "Jayden Higgins": "IR",      # NFL — torn ACL, out for the season
     "Spencer Strider": "IL",     # MLB — right elbow inflammation since June, hasn't pitched since, locker reportedly cleared out at end of the Braves' season; no indication of a 2026 return
     "Nick Kurtz": "IL",          # MLB — 60-day IL for chronic thumb tear (PRP injection Aug 4), done for 2026
