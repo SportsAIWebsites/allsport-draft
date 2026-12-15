@@ -36,6 +36,34 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-15 (prior run was 2026-12-14). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
+    # day still March 24). Re-verified all 27 existing tags plus a
+    # top-20/30 spot check per sport across all six leagues. No tag changes
+    # found tonight. One pool removal: Trey'Dez Green (CFB, LSU TE) declared
+    # for the 2027 NFL Draft on Dec 11, forgoing his remaining college
+    # eligibility and skipping LSU's bowl game and the rest of the season
+    # (WAFB, Wikipedia, Yardbarker, BVM Sports) — removed from CFB_RAW and
+    # PLAYER_TEAM entirely rather than tagged, since his college career is
+    # over (same treatment as other full-league-departure cases).
+    # Flagged for a closer look next run rather than guessed at tonight:
+    # David Pastrnak (NHL) became IR-eligible again today (Dec 15) but no
+    # activation confirmed yet; Nathan MacKinnon (NHL) had full practice
+    # participation Dec 11-12 with no clearance/return date set; Nikita
+    # Kucherov (NHL) still day-to-day, likely to miss a 5th straight game;
+    # Kawhi Leonard (NBA) recalled from the Raptors' G League affiliate but
+    # other reports say no return before Dec 26; Jalen Duren (NBA) reported
+    # "expected to practice this week" after his ankle setback, not yet
+    # confirmed back; Anthony Edwards, Paolo Banchero, Chet Holmgren, Jimmy
+    # Butler, Shaedon Sharpe (all NBA) unchanged, no new activation found;
+    # JT Toppin (CBB) season debut still unconfirmed per Dec 8 report
+    # (coach non-committal); Tyran Stokes (CBB) still playing through knee
+    # soreness, no clearance or worsening found; Ahmad Hardy (CFB) last
+    # confirmed update Oct 27, no Nov/Dec reporting found either way. Quinn
+    # Hughes (NHL, untagged) re-checked — the conflicting-injury search hit
+    # is for a different Quinn Hughes (Minnesota Wild), confirmed noise,
+    # left untagged.
+    #
     # Updated 2026-12-14 (prior run was 2026-12-13). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
     # day still March 24). Re-verified all 27 existing tags plus a
@@ -1456,7 +1484,6 @@ PLAYER_TEAM: dict[str, str] = {
     "Amare Ferrell": "Indiana",
     "Kelley Jones": "Mississippi State",
     "LJ Martin": "BYU",
-    "Trey'Dez Green": "LSU",
     "Jamari Johnson": "Oregon",
     # CBB
     "Thomas Haugh": "Florida",
@@ -2283,7 +2310,6 @@ CFB_RAW: list[tuple[str, str, int, int, int]] = [
     ("Caleb Hawkins", "RB", 2, 39.8, 82),
     ("Jadan Baugh", "RB", 2, 38.4, 82),
     ("LJ Martin", "RB", 3, 26.6, 82),
-    ("Trey'Dez Green", "TE", 2, 25.3, 82),
     ("Jamari Johnson", "TE", 3, 24.0, 82),
     ("DeSean Bishop", "RB", 3, 21.3, 82),
     ("Braylon Staley", "WR", 2, 20.0, 82),
