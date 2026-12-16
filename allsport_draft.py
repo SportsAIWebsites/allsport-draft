@@ -36,6 +36,37 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-16 (prior run was 2026-12-15). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
+    # day still March 24). Re-verified all 27 existing tags plus a
+    # top-20/30 spot check per sport across all six leagues (NFL/MLB,
+    # NHL/NBA, and CFB/CBB checked in parallel). Two changes tonight: (1)
+    # Ahmad Hardy (CFB, Missouri RB) cleared — has been playing a regular,
+    # ramping-up rotational role behind Jamal Roberts for 3+ weeks since his
+    # Oct 31 season debut, no longer fits the "questionable to return from
+    # gunshot wound" tag (KY3, Fox Sports, AP/NY1, SI Missouri); (2) Drew
+    # Mestemaker (CFB, Oklahoma State QB) removed from CFB_RAW and
+    # PLAYER_TEAM entirely — declared for the 2027 NFL Draft (Dec 12) and
+    # is skipping the Pop-Tarts Bowl vs. Clemson, forgoing his remaining
+    # college eligibility (Field Level Media, SI Oklahoma State, Heavy.com,
+    # journalarta.com), same treatment as Trey'Dez Green/Chris Paul/Anze
+    # Kopitar/Emmanuel Clase.
+    # Flagged for a closer look next run rather than guessed at tonight:
+    # Jeremiah Smith (CFB) — Ohio State is reportedly opting out of its bowl
+    # and he's widely speculated to declare for the 2027 draft, but no
+    # formal declaration by him or the school found yet, and one Dec 8
+    # report says he "doesn't rule out" an Ohio State return; David
+    # Pastrnak (NHL) — his latest IR stint's 7-day minimum has now elapsed,
+    # no activation confirmed; Jalen Duren (NBA) — conflicting reports on
+    # whether he's cleared for on-court activity or hit a fresh setback;
+    # Kawhi Leonard (NBA) — himself says no return before Dec 26; Paolo
+    # Banchero (NBA) — trending toward an imminent return per a Nov 29
+    # update; Chet Holmgren (NBA) — his original 8-10 week timeline is
+    # expiring right around now; JT Toppin (CBB) — still no confirmed
+    # 2026-27 debut as of a Dec 8 report (coach non-committal); Nathan
+    # MacKinnon and Nikita Kucherov (NHL) — unchanged, no fresher reporting
+    # found either way.
+    #
     # Updated 2026-12-15 (prior run was 2026-12-14). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
     # day still March 24). Re-verified all 27 existing tags plus a
@@ -239,7 +270,6 @@ PLAYER_STATUS: dict[str, str] = {
     "Jimmy Butler": "IR",        # NBA — torn ACL, will open 2026-27 season injured; return timeline reports diverge between Christmas and Feb 2027 (~1 year post-surgery)
     "JT Toppin": "OUT",          # CBB — ACL tear Feb 2026, Texas Tech has confirmed he will play in 2026-27 but still rehabbing as of late Oct per team reporting, no season debut confirmed yet
     "Donnie Freeman": "OUT",     # CBB — ruptured Achilles (offseason workout), out for 2026-27 season
-    "Ahmad Hardy": "Q",          # CFB — Missouri RB recovering from a gunshot wound (May 11); made his confirmed season debut vs. Arkansas (Oct 31) with 3 carries for 42 yards, still a clearly limited/backup role behind Jamal Roberts — bullet is still lodged near his femur, keep as Q while workload remains managed
     "Julian Sayin": "OUT",       # CFB — Ohio State QB, right shoulder injury vs. Indiana (Oct 17); Ryan Day called him out indefinitely with a plan in place in case he misses the rest of the season incl. postseason; true freshman Luke Fahey starting in his absence
     "Ricky Pearsall": "IR",      # NFL — PCL surgery, out for the season
     "Shaedon Sharpe": "IR",      # NBA — torn (lateral) meniscus in right knee, surgery late Aug 2026; ruled out ~6 months, targeting a late Feb/early Mar 2027 return, will miss start of 2026-27 season
@@ -1436,7 +1466,6 @@ PLAYER_TEAM: dict[str, str] = {
     "Jordan Seaton": "LSU",
     "Kewan Lacy": "Ole Miss",
     "Arch Manning": "Texas",
-    "Drew Mestemaker": "Oklahoma State",
     "Jayden Maiava": "USC",
     "Cam Coleman": "Texas",
     "Darian Mensah": "Miami",
@@ -2303,7 +2332,6 @@ CFB_RAW: list[tuple[str, str, int, int, int]] = [
     ("Keelon Russell", "QB", 2, 15, 82),
     ("EJ Crowell", "RB", 1, 15, 82),
     ("Malachi Toney", "WR", 2, 95.0, 82),
-    ("Drew Mestemaker", "QB", 1, 87.2, 82),
     ("Kevin Jennings", "QB", 3, 66.1, 82),
     ("KJ Duff", "WR", 3, 47.6, 82),
     ("Mario Craver", "WR", 3, 41.1, 82),
