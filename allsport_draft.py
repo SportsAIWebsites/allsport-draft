@@ -36,6 +36,44 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-17 (prior run was 2026-12-16). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
+    # day still March 24). Re-verified all 26 existing tags plus a
+    # top-20/30 spot check per sport across all six leagues. Three changes
+    # tonight: (1) Kirill Kaprizov (NHL, Wild LW) added as IR — placed on
+    # injured reserve Dec 12 with a lower-body injury, GM Bill Guerin said
+    # 7-14 days, missed games vs. Winnipeg (Dec 13) and Toronto (Dec 16)
+    # (Daily Faceoff, The Hockey News, Yardbarker); (2) KJ Duff (CFB,
+    # Rutgers WR) added as OUT — had season-ending high-ankle surgery
+    # reported ~Nov 11, ruled out for the rest of Rutgers' season
+    # (theScore, Heavy.com); missed in a prior run, not a new injury,
+    # backfilled tonight; (3) Tyran Stokes (CBB) cleared — played a full,
+    # unrestricted workload (21 pts) vs. Missouri on Dec 7 and has no
+    # reported DNP or limitation since, after weeks of playing through a
+    # knee/leg bone bruise (kctv5.com).
+    # Flagged for a closer look next run rather than guessed at tonight:
+    # Jeremiah Smith (CFB) — Ohio State's bowl opt-out is now confirmed
+    # official (announced ~Dec 4), so his season with the Buckeyes is over,
+    # but as of the latest reporting found he has NOT formally declared for
+    # the 2027 NFL Draft or confirmed a return to Ohio State ("I'll have to
+    # see," "we'll have to see the next couple of weeks" — Bleacher
+    # Report, theScore); left untagged and in the pool pending a real
+    # declaration — a team's bowl opt-out alone isn't a player health/
+    # eligibility status; David Pastrnak (NHL) — was briefly activated off
+    # IR Dec 5 (played 2 games) before going back on IR Dec 9, matching the
+    # existing tag; no activation confirmed since; Nathan MacKinnon (NHL) —
+    # full/ahead-of-schedule practice participation as of Dec 11-12 but
+    # still no return date given; Nikita Kucherov (NHL) — absence has now
+    # extended past 5 games with no IR placement or timeline from the
+    # team; Jalen Duren (NBA) — was cleared for on-court activity and a
+    # G-League rehab assignment (~Dec 11) but suffered an apparent ankle
+    # setback during it and remains out; Kawhi Leonard (NBA) — individual
+    # workouts and a G League Raptors 905 stint but still no 2026-27 debut;
+    # Paolo Banchero, Chet Holmgren, Anthony Edwards, Jimmy Butler, Shaedon
+    # Sharpe (all NBA) — unchanged, no activation found; JT Toppin (CBB) —
+    # still no confirmed season debut per a Dec 8 report (coach
+    # non-committal, "not there yet").
+    #
     # Updated 2026-12-16 (prior run was 2026-12-15). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
     # day still March 24). Re-verified all 27 existing tags plus a
@@ -286,9 +324,10 @@ PLAYER_STATUS: dict[str, str] = {
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
     "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
-    "Tyran Stokes": "Q",          # CBB — Kansas SF, ongoing right knee/leg bone bruise since ~Nov 18; missed games vs. WVU (Nov 20) and Northern Iowa (Nov 30) with knee soreness, played through it in other games, HC Bill Self uncertain on severity
     "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline extended to ~12 weeks after a Nov 21 specialist visit, expected out until after the NHL All-Star break
     "David Pastrnak": "IR",       # NHL — Bruins RW, placed on injured reserve Dec 9 with a lower-body injury (Alex Steeves recalled on emergency basis); minimum 7-day NHL IR stint, no return confirmed yet
+    "Kirill Kaprizov": "IR",      # NHL — Wild LW, placed on injured reserve Dec 12 with a lower-body injury; GM Bill Guerin said 7-14 days, missed games vs. Winnipeg (Dec 13) and Toronto (Dec 16)
+    "KJ Duff": "OUT",             # CFB — Rutgers WR, season-ending high-ankle surgery reported ~Nov 11, ruled out for the rest of Rutgers' 2026 season
 }
 
 
