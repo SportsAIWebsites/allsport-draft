@@ -36,6 +36,45 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-20 (prior run was 2026-12-17 — a 3-day gap). NFL, CFB,
+    # NHL, NBA, and CBB seasons are all live (MLB in offseason, no MLB Q/D).
+    # Re-verified all 27 existing tags plus a top-20/30 spot check per sport
+    # across all six leagues. Two clears tonight, both NHL players confirmed
+    # activated and playing again: (1) David Pastrnak (NHL, Bruins RW) —
+    # activated off IR Dec 17 ahead of the Blues game and has been playing
+    # since (leads the Bruins with 33 points in 27 games as of this check;
+    # Daily Faceoff, Boston Globe); (2) Nikita Kucherov (NHL, Lightning RW)
+    # — full participant at morning skate and expected back Dec 17 vs.
+    # Calgary per the Lightning and NHL.com's own "returning to lineup"
+    # report after a 7-game absence; no report of a setback since (NHL.com).
+    # No other changes — every other existing tag (Tyreek Hill, Jayden
+    # Higgins, Spencer Strider, Nick Kurtz, Jimmy Butler, JT Toppin, Donnie
+    # Freeman, Julian Sayin, Ricky Pearsall, Shaedon Sharpe, Dante Moore,
+    # De'Von Achane, Jaxson Dart, Duce Robinson, Avery Johnson, Jalen Duren,
+    # Anthony Edwards, Kewan Lacy, Kawhi Leonard, Paolo Banchero, Chet
+    # Holmgren, Puka Nacua, Nathan MacKinnon, Kirill Kaprizov, KJ Duff) was
+    # re-confirmed accurate with no change in underlying status. Notably
+    # still unconfirmed-back despite "imminent return" chatter: Jalen Duren
+    # (NBA, teased a return on social Dec 15 but no official activation
+    # found) and Kawhi Leonard (NBA, still no confirmed game action since
+    # his early-Nov return-to-play process began — flagged for another
+    # look next run). Nathan MacKinnon's timeline has shortened — Avalanche
+    # coach Jared Bednar said (Dec 15) he's now tracking for a possible
+    # Winter Classic (Dec 31) return, well ahead of the original
+    # post-All-Star-break estimate — left as IR since he has not actually
+    # played yet. Kirill Kaprizov's GM-given 7-14 day window (from Dec 12)
+    # runs through ~Dec 26, so still within the expected IR window.
+    # Checked but left alone (college football bowl season/CFP underway):
+    # Jeremiah Smith (CFB) still has not formally declared for the NFL
+    # draft or confirmed an Ohio State return ("we'll see," Dec 9) — a
+    # bowl/CFP opt-out alone isn't a declaration, left untagged and in the
+    # pool; Malachi Toney (CFB) already returned from his ankle injury and
+    # played unrestricted in the ACC title game and tonight's CFP opener
+    # vs. Texas Tech, correctly untagged; Trinidad Chambliss (CFB) had an
+    # in-game concussion evaluation in today's CFP opener vs. Tulane but
+    # was cleared and returned the same game, not a multi-game absence, no
+    # tag applied.
+    #
     # Updated 2026-12-17 (prior run was 2026-12-16). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
     # day still March 24). Re-verified all 26 existing tags plus a
@@ -323,9 +362,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
-    "Nikita Kucherov": "Q",       # NHL — Lightning RW, day-to-day with an undisclosed lower-body injury since leaving the Nov 28 game vs. Florida; missed the Dec 3 game at Montreal, no IR placement, no timeline yet
-    "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline extended to ~12 weeks after a Nov 21 specialist visit, expected out until after the NHL All-Star break
-    "David Pastrnak": "IR",       # NHL — Bruins RW, placed on injured reserve Dec 9 with a lower-body injury (Alex Steeves recalled on emergency basis); minimum 7-day NHL IR stint, no return confirmed yet
+    "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline has since shortened, now targeting a possible Winter Classic (Dec 31) return
     "Kirill Kaprizov": "IR",      # NHL — Wild LW, placed on injured reserve Dec 12 with a lower-body injury; GM Bill Guerin said 7-14 days, missed games vs. Winnipeg (Dec 13) and Toronto (Dec 16)
     "KJ Duff": "OUT",             # CFB — Rutgers WR, season-ending high-ankle surgery reported ~Nov 11, ruled out for the rest of Rutgers' 2026 season
 }
