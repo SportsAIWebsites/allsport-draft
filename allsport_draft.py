@@ -74,6 +74,11 @@ PLAYER_STATUS: dict[str, str] = {
     # in-game concussion evaluation in today's CFP opener vs. Tulane but
     # was cleared and returned the same game, not a multi-game absence, no
     # tag applied.
+    # Follow-up pass same night: added Cade Cunningham (NBA, Pistons PG) as
+    # OUT — missed his 11th straight game Dec 18 vs. Cleveland with right
+    # knee tendinopathy; the team's own medical update says he's responding
+    # well to treatment but still ~2 weeks from being re-evaluated, no
+    # activation (Pistons official release, Heavy.com, NBC Sports/Shams).
     #
     # Updated 2026-12-17 (prior run was 2026-12-16). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D; 2027 opening
@@ -365,6 +370,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline has since shortened, now targeting a possible Winter Classic (Dec 31) return
     "Kirill Kaprizov": "IR",      # NHL — Wild LW, placed on injured reserve Dec 12 with a lower-body injury; GM Bill Guerin said 7-14 days, missed games vs. Winnipeg (Dec 13) and Toronto (Dec 16)
     "KJ Duff": "OUT",             # CFB — Rutgers WR, season-ending high-ankle surgery reported ~Nov 11, ruled out for the rest of Rutgers' 2026 season
+    "Cade Cunningham": "OUT",      # NBA — Pistons PG, right knee tendinopathy; missed his 11th straight game Dec 18 vs. Cleveland, team's own medical update says he's still ~2 weeks from being re-evaluated
 }
 
 
