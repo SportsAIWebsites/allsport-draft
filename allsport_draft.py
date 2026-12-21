@@ -36,6 +36,51 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-21 (prior run was 2026-12-20). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
+    # all 26 existing tags plus a top-20/30 spot check per sport across all
+    # six leagues (six parallel research passes, one per sport). Three
+    # changes tonight, all NHL/NBA: (1) Nathan MacKinnon (NHL, Avalanche C)
+    # cleared — activated off IR and played vs. the Kraken Dec 20/21 after
+    # missing 16 games, ahead of his original post-All-Star-break timeline
+    # (TSN, ESPN, KFGO, The Hockey News); (2) Mikko Rantanen (NHL, Stars RW)
+    # added as IR — placed on injured reserve Dec 20 with a "pretty
+    # serious" hand injury after being struck by a teammate's shot in the
+    # Dec 19 loss to Winnipeg, no return timetable given (ESPN, CBS Sports,
+    # Daily Faceoff, Yahoo Sports, AP wire); (3) Jalen Johnson (NBA, Hawks
+    # SF) added as OUT — left ankle sprain suffered ~Dec 13 vs. Portland,
+    # Hawks said Dec 15 he'd be re-evaluated in 10-14 days (earliest return
+    # ~Dec 24-28, so still out as of tonight) (TSN, AJC).
+    # No other changes — every other existing tag (Tyreek Hill, Jayden
+    # Higgins, Spencer Strider, Nick Kurtz, Jimmy Butler, JT Toppin, Donnie
+    # Freeman, Julian Sayin, Ricky Pearsall, Shaedon Sharpe, Dante Moore,
+    # De'Von Achane, Jaxson Dart, Duce Robinson, Avery Johnson, Jalen Duren,
+    # Anthony Edwards, Kewan Lacy, Kawhi Leonard, Paolo Banchero, Chet
+    # Holmgren, Puka Nacua, Kirill Kaprizov, KJ Duff, Cade Cunningham) was
+    # re-confirmed accurate with no change in underlying status.
+    # Still mid-resolution, re-check next run rather than guess: Kirill
+    # Kaprizov (NHL) — "encouraging" per a Dec 17 report but no confirmed
+    # return yet, still plausibly inside his 7-14 day (from Dec 12) window
+    # through ~Dec 26; Jalen Duren (NBA) — "teased an imminent return" on
+    # social Dec 15 after ~2 months out but no source confirms activation;
+    # Kawhi Leonard (NBA) — recalled from a G League (Raptors 905) rehab
+    # assignment ~Dec 11, individual workouts only as of Dec 15, still no
+    # confirmed 2026-27 debut; Anthony Edwards (NBA) — most recent concrete
+    # update is Nov 19-20 (no timetable), original ~late-Dec target has
+    # arrived with no activation confirmed either way; Jeremiah Smith (CFB)
+    # — still has not formally declared for the NFL draft or confirmed an
+    # Ohio State return (Dec 8, "doesn't rule out" a return) despite Ohio
+    # State's season being over; left untagged and in the pool pending an
+    # actual declaration. Also resolved without a tag needed: Julian Sayin
+    # (CFB) announced Dec 13-14 he's returning to Ohio State for 2027 —
+    # confirms he's not leaving the program, OUT tag for the remainder of
+    # 2026 stands; Trinidad Chambliss (CFB) had a halftime concussion
+    # evaluation in the Dec 20 CFP opener vs. Tulane, cleared, and returned
+    # for the third quarter — resolved same game, no tag; David Pastrnak
+    # (NHL) had a second brief IR stint in early/mid-Dec but already
+    # returned to the lineup Dec 17 vs. St. Louis, already untagged
+    # correctly.
+    #
     # Updated 2026-12-20 (prior run was 2026-12-17 — a 3-day gap). NFL, CFB,
     # NHL, NBA, and CBB seasons are all live (MLB in offseason, no MLB Q/D).
     # Re-verified all 27 existing tags plus a top-20/30 spot check per sport
@@ -367,10 +412,11 @@ PLAYER_STATUS: dict[str, str] = {
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
-    "Nathan MacKinnon": "IR",     # NHL — Avalanche C, lower-body injury from a Nov 12 cross-check vs. Ottawa; timeline has since shortened, now targeting a possible Winter Classic (Dec 31) return
     "Kirill Kaprizov": "IR",      # NHL — Wild LW, placed on injured reserve Dec 12 with a lower-body injury; GM Bill Guerin said 7-14 days, missed games vs. Winnipeg (Dec 13) and Toronto (Dec 16)
     "KJ Duff": "OUT",             # CFB — Rutgers WR, season-ending high-ankle surgery reported ~Nov 11, ruled out for the rest of Rutgers' 2026 season
     "Cade Cunningham": "OUT",      # NBA — Pistons PG, right knee tendinopathy; missed his 11th straight game Dec 18 vs. Cleveland, team's own medical update says he's still ~2 weeks from being re-evaluated
+    "Mikko Rantanen": "IR",       # NHL — Stars RW, placed on injured reserve Dec 20 with a hand injury after being struck by a teammate's shot vs. Winnipeg (Dec 19); no return timetable given
+    "Jalen Johnson": "OUT",       # NBA — Hawks SF, left ankle sprain suffered ~Dec 13 vs. Portland; team said (Dec 15) he'd be re-evaluated in 10-14 days, earliest return ~Dec 24-28
 }
 
 
