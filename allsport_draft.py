@@ -36,6 +36,42 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-23 (prior run was 2026-12-22). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
+    # all 25 existing tags plus a top-20/30 spot check per sport across all
+    # six leagues. One change tonight: Tyrese Haliburton (NBA, Pacers PG) —
+    # added back as OUT after re-aggravating the same left hamstring Dec 16
+    # vs. Golden State, just 10 games after returning Dec 1 from an earlier
+    # 16-game absence with that injury; per Shams Charania/ESPN and NBA.com
+    # he's out for an extended period, re-evaluated in ~3 weeks, no firm
+    # return date yet. No other changes — every other existing tag
+    # re-confirmed accurate with no change in underlying status (Tyreek
+    # Hill, Jayden Higgins, Ricky Pearsall, De'Von Achane, Jaxson Dart, Puka
+    # Nacua, Spencer Strider, Nick Kurtz, Jimmy Butler, JT Toppin, Donnie
+    # Freeman, Julian Sayin, Dante Moore, Duce Robinson, Avery Johnson,
+    # Anthony Edwards, Kewan Lacy, Kawhi Leonard, Paolo Banchero, Chet
+    # Holmgren, KJ Duff, Cade Cunningham, Mikko Rantanen, Jalen Johnson). No
+    # pool removals — no one confirmed to have left a league entirely.
+    # Several cases remain mid-resolution, re-check next run rather than
+    # guess: Kawhi Leonard (NBA) — recalled from a G League rehab
+    # assignment but no confirmed box-score return yet; Chet Holmgren (NBA)
+    # — 8-10 week timeline (from ~Oct 30) running to ~late Dec/early Jan,
+    # still not activated; Cade Cunningham (NBA) — back at practice Dec 18
+    # but not cleared for games, next team update expected ~Dec 25; Jalen
+    # Johnson (NBA) — unconfirmed Dec 26 target return; Anthony Edwards
+    # (NBA) and Paolo Banchero (NBA) — no reporting newer than late
+    # November found; Jimmy Butler (NBA) — Warriors say no formal timeline
+    # update until January; Mikko Rantanen (NHL) — still no return
+    # timetable since the Dec 20 IR placement; JT Toppin (CBB) — still no
+    # confirmed 2026-27 season debut as of a Dec 8 "not there yet" team
+    # update, over 10 months post-ACL; Jeremiah Smith (CFB) — still has not
+    # formally declared for the NFL draft or confirmed an Ohio State
+    # return, left untagged pending an actual declaration. Also checked and
+    # left untagged: Mike Evans (NFL, 49ers WR) has a lingering Achilles
+    # tendinitis he's managing week-to-week (missed some practice time) but
+    # was last confirmed active Week 14 (Dec 13) with no current OUT/Q
+    # designation found — not confident enough to tag.
+    #
     # Updated 2026-12-22 (prior run was 2026-12-21). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
     # all 27 existing tags plus a top-20/30 spot check per sport across all
@@ -452,6 +488,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Cade Cunningham": "OUT",      # NBA — Pistons PG, right knee tendinopathy; missed his 11th straight game Dec 18 vs. Cleveland, team's own medical update says he's still ~2 weeks from being re-evaluated
     "Mikko Rantanen": "IR",       # NHL — Stars RW, placed on injured reserve Dec 20 with a hand injury after being struck by a teammate's shot vs. Winnipeg (Dec 19); no return timetable given
     "Jalen Johnson": "OUT",       # NBA — Hawks SF, left ankle sprain suffered ~Dec 13 vs. Portland; team said (Dec 15) he'd be re-evaluated in 10-14 days, earliest return ~Dec 24-28
+    "Tyrese Haliburton": "OUT",   # NBA — Pacers PG, re-aggravated the same left hamstring Dec 16 vs. Golden State, 10 games after an earlier Dec 1 return from a 16-game absence with it; out for an extended period, re-evaluated in ~3 weeks, no firm return date
 }
 
 
