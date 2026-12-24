@@ -36,6 +36,60 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-24 (prior run was 2026-12-23). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
+    # all 26 existing tags plus a top-20/30 spot check per sport across all
+    # six leagues (six parallel research passes, one per sport). No tag
+    # changes tonight — every existing tag (Tyreek Hill, Jayden Higgins,
+    # Spencer Strider, Nick Kurtz, Jimmy Butler, JT Toppin, Donnie Freeman,
+    # Julian Sayin, Ricky Pearsall, Shaedon Sharpe, Dante Moore, De'Von
+    # Achane, Jaxson Dart, Duce Robinson, Avery Johnson, Anthony Edwards,
+    # Kewan Lacy, Kawhi Leonard, Paolo Banchero, Chet Holmgren, Puka Nacua,
+    # KJ Duff, Cade Cunningham, Mikko Rantanen, Jalen Johnson, Tyrese
+    # Haliburton) re-confirmed accurate with no change in underlying status.
+    # One pool removal: Ryan Williams (CFB, Alabama WR) declared for the
+    # 2027 NFL Draft on Dec 14 and is skipping Alabama's bowl game — left
+    # college football entirely (now going by Ryan Coleman-Williams per
+    # multiple outlets), removed from CFB_RAW per the same handling as
+    # Chris Paul/Kopitar/Clase. Notable non-tag context gathered tonight:
+    # Kawhi Leonard (NBA) had arthroscopic knee surgery Dec 17, Raptors now
+    # say ~2 more months, next update after the Feb All-Star break — still
+    # tagged OUT, just a longer timeline than previously known; Julian
+    # Sayin (CFB) confirmed returning to Ohio State for 2027 (no portal/
+    # draft declaration), and Ohio State voluntarily opted out of its own
+    # bowl game entirely (Dec 4), so he has no remaining 2026 games either
+    # way; Avery Johnson (CFB) announced Dec 13 he will enter the transfer
+    # portal after K-State rather than return for a 5th season — continuing
+    # his college career elsewhere, not declaring for the draft, so he
+    # stays in the pool with his existing OUT tag (season already over for
+    # him regardless of destination). Three NHL players left games with
+    # undisclosed injuries right at the edge of this check window and
+    # aren't yet confirmed enough to tag — re-check next run: Kyle Connor
+    # (Jets, exited Dec 21 vs. Dallas), Ilya Sorokin (Islanders, exited
+    # Dec 20 vs. Rangers), Andrei Vasilevskiy (Lightning, left early Dec 15,
+    # sat out Dec 17). Still mid-resolution from prior runs, re-check next
+    # run rather than guess: Chet Holmgren (NBA) — 8-10 week timeline now
+    # running past Dec 24, Thunder's Dec 29 home game vs. Bucks floated as
+    # a plausible activation point but not yet confirmed; Cade Cunningham
+    # (NBA) — spotted at practice Dec 18 but tendinopathy still fluctuating
+    # day-to-day, next team update expected ~Dec 25; Jalen Johnson (NBA) —
+    # unconfirmed internal target of Dec 26 vs. Charlotte; Anthony Edwards
+    # (NBA) — no reporting newer than the Nov 20 "no clue" update despite
+    # the original ~2-month target landing right around now; Jimmy Butler
+    # (NBA) — Warriors still say no formal timeline update until January,
+    # ESPN/Shams reports diverge between a Jan-Feb return and "before the
+    # Feb 12 trade deadline"; Mikko Rantanen (NHL) — still no return
+    # timetable since the Dec 20 IR placement; JT Toppin (CBB) — Dec 22
+    # reporting says his return has been pushed back further, now possibly
+    # into conference play, still no season debut; Kewan Lacy (CFB) — per a
+    # Dec report still only "weighing" the 2027 draft vs. the transfer
+    # portal, no decision made yet; Jeremiah Smith (CFB) — still has not
+    # formally declared for the NFL draft despite Ohio State's bowl opt-out
+    # citing players like him preparing for it, left untagged pending an
+    # actual declaration; Mike Evans (NFL, 49ers WR) — still described as
+    # tendinitis (not a tear) managed week-to-week, no confirmed Dec update
+    # beyond Nov 17, left untagged, not confident enough to tag.
+    #
     # Updated 2026-12-23 (prior run was 2026-12-22). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
     # all 25 existing tags plus a top-20/30 spot check per sport across all
@@ -2477,7 +2531,6 @@ CBB_RAW: list[tuple[str, str, int, int, int]] = [
 CFB_RAW: list[tuple[str, str, int, int, int]] = [
     ("Jeremiah Smith", "WR", 3, 99.0, 88),
     ("Arch Manning", "QB", 2, 88.5, 82),
-    ("Ryan Williams", "WR", 2, 15, 82),
     ("LaNorris Sellers", "QB", 2, 15, 85),
     ("Julian Sayin", "QB", 2, 75.3, 82),
     ("DJ Lagway", "QB", 2, 15, 75),
