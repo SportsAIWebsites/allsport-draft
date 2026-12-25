@@ -36,6 +36,37 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-25 (prior run was 2026-12-24). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
+    # all 26 existing tags plus a top-20/30 spot check per sport across all
+    # six leagues (six parallel research passes, one per sport). Two new
+    # tags tonight, both NHL goalies previously flagged as "exited games
+    # with undisclosed injuries, not yet confirmed enough to tag" in the
+    # prior run: Ilya Sorokin (Islanders) confirmed day-to-day with a
+    # lower-body injury since Dec 20 (Varlamov starting in his place) and
+    # Andrei Vasilevskiy (Lightning) confirmed day-to-day with an
+    # upper-body injury, having missed 3 straight games since Dec 15 and
+    # questionable for the next one — both tagged Q. The third player from
+    # that same watch list, Kyle Connor (NHL), resolved clean: he returned
+    # to the lineup and needs no tag. No pool removals tonight — no player
+    # was found to have left their league entirely. Every pre-existing tag
+    # re-confirmed accurate with no change in underlying status: Tyreek
+    # Hill (still suspended rest of season, unsigned FA), Jayden Higgins,
+    # Ricky Pearsall, De'Von Achane, Jaxson Dart, Puka Nacua (all NFL IR),
+    # Spencer Strider, Nick Kurtz (MLB IL, offseason, no new recovery news),
+    # Jimmy Butler, Shaedon Sharpe, Anthony Edwards, Kawhi Leonard, Paolo
+    # Banchero, Chet Holmgren, Tyrese Haliburton (NBA — unchanged, though
+    # Jalen Johnson and Cade Cunningham both look close to an imminent
+    # return per practice/matchup signals, not yet confirmed enough to
+    # clear tonight), JT Toppin, Donnie Freeman (CBB), Julian Sayin, Dante
+    # Moore, Duce Robinson, Avery Johnson, Kewan Lacy, KJ Duff (CFB), and
+    # Mikko Rantanen (NHL, still no firm return timetable since the Dec 20
+    # IR placement). Also spot-checked: Tyran Stokes (CBB) has a recurring
+    # knee-soreness concern per his coach through mid-December but nothing
+    # confirmed enough to re-add a Q tag tonight — worth a look next run.
+    #
+    # ---- prior run's log below ----
+    #
     # Updated 2026-12-24 (prior run was 2026-12-23). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
     # all 26 existing tags plus a top-20/30 spot check per sport across all
@@ -543,6 +574,8 @@ PLAYER_STATUS: dict[str, str] = {
     "Mikko Rantanen": "IR",       # NHL — Stars RW, placed on injured reserve Dec 20 with a hand injury after being struck by a teammate's shot vs. Winnipeg (Dec 19); no return timetable given
     "Jalen Johnson": "OUT",       # NBA — Hawks SF, left ankle sprain suffered ~Dec 13 vs. Portland; team said (Dec 15) he'd be re-evaluated in 10-14 days, earliest return ~Dec 24-28
     "Tyrese Haliburton": "OUT",   # NBA — Pacers PG, re-aggravated the same left hamstring Dec 16 vs. Golden State, 10 games after an earlier Dec 1 return from a 16-game absence with it; out for an extended period, re-evaluated in ~3 weeks, no firm return date
+    "Ilya Sorokin": "Q",           # NHL — Islanders G, exited Dec 20 win over the Rangers in the 3rd period; team announced Dec 22 he's day-to-day with a lower-body injury, Varlamov starting in his place, no return date yet
+    "Andrei Vasilevskiy": "Q",      # NHL — Lightning G, left the Dec 15 game vs. Pittsburgh after one period with an upper-body injury; has missed 3 straight games since, questionable for the next one, coach downplayed severity but no return date yet
 }
 
 
