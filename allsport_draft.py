@@ -36,6 +36,33 @@ COLLEGE_SPORTS = {"CBB", "CFB"}
 # players who have left their league entirely are removed from the
 # relevant *_RAW list instead of tagged here.
 PLAYER_STATUS: dict[str, str] = {
+    # Updated 2026-12-26 (prior run was 2026-12-25). NFL, CFB, NHL, NBA, and
+    # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
+    # all 28 existing tags plus a top-20/28 spot check per sport across all
+    # six leagues (six parallel research passes, one per sport). One new
+    # tag tonight: Tyran Stokes (CBB, Kansas SF) — flagged for weeks as a
+    # recurring-knee-soreness watch, now confirmed as an actual DNP pattern
+    # (held out of games Nov 30 and Dec 22 specifically for knee soreness
+    # per coach Bill Self), tagged Q. No pool removals tonight — Avery
+    # Johnson (CFB) confirmed entering the transfer portal (not the NFL
+    # draft) stays in the pool with his existing OUT tag, same handling as
+    # the prior run (continuing his college career elsewhere, not leaving
+    # football). Every other existing tag re-confirmed accurate with no
+    # change in underlying status: Tyreek Hill, Jayden Higgins, Ricky
+    # Pearsall, De'Von Achane, Jaxson Dart, Puka Nacua (NFL IR/OUT),
+    # Spencer Strider, Nick Kurtz (MLB IL, offseason), Jimmy Butler,
+    # Shaedon Sharpe, Anthony Edwards, Kawhi Leonard, Paolo Banchero, Chet
+    # Holmgren, Cade Cunningham, Jalen Johnson, Tyrese Haliburton (NBA —
+    # Jalen Johnson's 10-14 day re-eval window now lands right around
+    # today but no confirmed return found yet, highest-priority re-check
+    # next run), JT Toppin, Donnie Freeman (CBB), Julian Sayin, Dante
+    # Moore, Duce Robinson, Kewan Lacy, KJ Duff (CFB), Mikko Rantanen,
+    # Ilya Sorokin (NHL — unchanged), and Andrei Vasilevskiy (NHL — one
+    # ambiguous Dec 22 item hints he may be nearing a return, not confirmed
+    # enough to clear tonight, re-check next run).
+    #
+    # ---- prior run's log below ----
+    #
     # Updated 2026-12-25 (prior run was 2026-12-24). NFL, CFB, NHL, NBA, and
     # CBB seasons are all live (MLB in offseason, no MLB Q/D). Re-verified
     # all 26 existing tags plus a top-20/30 spot check per sport across all
@@ -555,6 +582,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Jimmy Butler": "IR",        # NBA — torn ACL, will open 2026-27 season injured; return timeline reports diverge between Christmas and Feb 2027 (~1 year post-surgery)
     "JT Toppin": "OUT",          # CBB — ACL tear Feb 2026, Texas Tech has confirmed he will play in 2026-27 but still rehabbing as of late Oct per team reporting, no season debut confirmed yet
     "Donnie Freeman": "OUT",     # CBB — ruptured Achilles (offseason workout), out for 2026-27 season
+    "Tyran Stokes": "Q",          # CBB — Kansas SF, bone bruise in right knee (MRI after Nov 17 vs. UNLV); played through soreness for a few weeks but held out of games Nov 30 and Dec 22 specifically for knee soreness per coach Bill Self — a confirmed recurring DNP pattern, not season-ending
     "Julian Sayin": "OUT",       # CFB — Ohio State QB, right shoulder injury vs. Indiana (Oct 17); Ryan Day called him out indefinitely with a plan in place in case he misses the rest of the season incl. postseason; true freshman Luke Fahey starting in his absence
     "Ricky Pearsall": "IR",      # NFL — PCL surgery, out for the season
     "Shaedon Sharpe": "IR",      # NBA — torn (lateral) meniscus in right knee, surgery late Aug 2026; ruled out ~6 months, targeting a late Feb/early Mar 2027 return, will miss start of 2026-27 season
@@ -565,7 +593,7 @@ PLAYER_STATUS: dict[str, str] = {
     "Avery Johnson": "OUT",       # CFB — Kansas State QB, neck/shoulder injury; confirmed (Nov 18 report) sidelined for the remainder of the 2026 season after missing 5 straight games, eligible to return for a 5th season in 2027
     "Anthony Edwards": "OUT",    # NBA — Timberwolves, right knee arthroscopic "cleanup" procedure; as of a Nov 20 update he still has "no clue" on a return date, original target was up-to-two-months (~late Dec)
     "Kewan Lacy": "OUT",          # CFB — Ole Miss RB, dislocated (left) shoulder vs. Texas (Oct 25); multiple Nov reports now say he's done for the rest of the 2026 season, no return since
-    "Kawhi Leonard": "OUT",       # NBA — now with the Raptors (Sept 15 trade for Brandon Ingram, PLAYER_TEAM corrected to TOR), left knee swelling since ~Oct 25-26; completed treatment and began return-to-play process early Nov, current game activity unclear from available reporting — re-check next run
+    "Kawhi Leonard": "OUT",       # NBA — now with the Raptors (Sept 15 trade for Brandon Ingram, PLAYER_TEAM corrected to TOR), left knee swelling since ~Oct 25-26; underwent arthroscopic knee surgery Dec 17 for the persistent swelling, Raptors said ~2 more months (could miss rest of Dec, all of Jan, much of Feb), next update expected after the All-Star break
     "Paolo Banchero": "OUT",      # NBA — Magic, low-grade right high ankle sprain suffered vs. Timberwolves ~Oct 24-25; as of a Nov 29 update he says he's "right on schedule" but still not yet activated
     "Chet Holmgren": "OUT",       # NBA — Thunder, small patellar tendon tear in his right knee first felt ~Oct 25 vs. Suns; team opted for biological treatment over surgery (announced Oct 30-31), 8-10 week timeline running to ~late Dec/early Jan, still out
     "Puka Nacua": "IR",           # NFL — Rams WR, MCL/PCL sprains + turf toe suffered on the final offensive snap vs. Washington (Nov 8); had knee surgery, multiple sources say he's out for the rest of the regular season and likely the playoffs too (4-5 month recovery estimate)
